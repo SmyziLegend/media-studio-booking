@@ -1,0 +1,18 @@
+<mxfile host="app.diagrams.net"><diagram name="Architecture"><mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" page="1" pageWidth="1169" pageHeight="827"><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="u" value="Пользователь / Postman&#xa;Context" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf" vertex="1" parent="1"><mxGeometry x="450" y="30" width="220" height="60" as="geometry"/></mxCell>
+<mxCell id="g" value="API Gateway (YARP)&#xa;Container" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6" vertex="1" parent="1"><mxGeometry x="450" y="140" width="220" height="65" as="geometry"/></mxCell>
+<mxCell id="e" value="Equipment Service&#xa;ASP.NET Core" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366" vertex="1" parent="1"><mxGeometry x="80" y="300" width="220" height="75" as="geometry"/></mxCell>
+<mxCell id="b" value="Booking Service&#xa;ASP.NET Core" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366" vertex="1" parent="1"><mxGeometry x="470" y="300" width="220" height="75" as="geometry"/></mxCell>
+<mxCell id="n" value="Notification Service&#xa;ASP.NET Core" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366" vertex="1" parent="1"><mxGeometry x="850" y="300" width="220" height="75" as="geometry"/></mxCell>
+<mxCell id="p" value="PostgreSQL 16&#xa;equipment / bookings / notification_logs" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#fff2cc;strokeColor=#d6b656" vertex="1" parent="1"><mxGeometry x="420" y="520" width="300" height="90" as="geometry"/></mxCell>
+<mxCell id="a1" style="endArrow=block;html=1" edge="1" parent="1" source="u" target="g"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a2" style="endArrow=block;html=1" edge="1" parent="1" source="g" target="e"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a3" style="endArrow=block;html=1" edge="1" parent="1" source="g" target="b"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a4" style="endArrow=block;html=1" edge="1" parent="1" source="g" target="n"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a5" value="HTTP" style="endArrow=block;html=1" edge="1" parent="1" source="b" target="e"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a6" value="HTTP" style="endArrow=block;html=1" edge="1" parent="1" source="b" target="n"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a7" style="endArrow=block;html=1" edge="1" parent="1" source="e" target="p"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a8" style="endArrow=block;html=1" edge="1" parent="1" source="b" target="p"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a9" style="endArrow=block;html=1" edge="1" parent="1" source="n" target="p"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>
